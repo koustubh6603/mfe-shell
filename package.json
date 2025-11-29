@@ -7,7 +7,8 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "serve:ssr:mfe-shell": "node dist/mfe-shell/server/server.mjs"
+    "serve:ssr:mfe-shell": "node dist/mfe-shell/server/server.mjs",
+    "run:all": "node node_modules/@angular-architects/module-federation/src/server/mf-dev-server.js"
   },
   "prettier": {
     "printWidth": 100,
@@ -24,6 +25,7 @@
   "private": true,
   "packageManager": "npm@11.6.4",
   "dependencies": {
+    "@angular-architects/module-federation": "^20.0.0",
     "@angular/common": "^21.0.0",
     "@angular/compiler": "^21.0.0",
     "@angular/core": "^21.0.0",
@@ -37,12 +39,14 @@
     "tslib": "^2.3.0"
   },
   "devDependencies": {
+    "@angular-devkit/build-angular": "^21.0.0",
     "@angular/build": "^21.0.0",
     "@angular/cli": "^21.0.0",
     "@angular/compiler-cli": "^21.0.0",
     "@types/express": "^5.0.1",
     "@types/node": "^20.17.19",
     "jsdom": "^27.1.0",
+    "ngx-build-plus": "^20.0.0",
     "typescript": "~5.9.2",
     "vitest": "^4.0.8"
   }
